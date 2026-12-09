@@ -1,0 +1,6 @@
+{
+  "max_images": 30,
+  "max_projects": 5,
+  "publish_days": 5,
+  "storage_days": 30
+}

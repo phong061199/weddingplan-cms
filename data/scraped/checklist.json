@@ -1,0 +1,297 @@
+[
+  {
+    "time": "TRƯỚC ĐÁM CƯỚI 6 THÁNG",
+    "categories": [
+      {
+        "name": "Sức khoẻ",
+        "items": [
+          {
+            "id": 1,
+            "label": "Khám sức khoẻ tổng quát trước hôn nhân",
+            "status": false
+          },
+          {
+            "id": 2,
+            "label": "Đi spa chăm sóc da",
+            "status": false
+          },
+          {
+            "id": 3,
+            "label": "Duy trì đắp mặt nạ dưỡng ẩm 1 tuần 3 lần",
+            "status": false
+          },
+          {
+            "id": 4,
+            "label": "Duy trì dưỡng tóc",
+            "status": false
+          },
+          {
+            "id": 5,
+            "label": "Duy trì chăm sóc răng",
+            "status": false
+          }
+        ]
+      },
+      {
+        "name": "Nghi lễ truyền thống",
+        "items": [
+          {
+            "id": 6,
+            "label": "2 gia đình gặp mặt",
+            "status": false
+          },
+          {
+            "id": 7,
+            "label": "Chốt ngày các sự kiện: \n- Ngày dạm ngõ \n- Ngày ăn hỏi \n- Ngày cưới",
+            "status": false
+          },
+          {
+            "id": 8,
+            "label": "Tìm hiểu các nghi lễ truyền thống",
+            "status": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "TRƯỚC ĐÁM CƯỚI 4 THÁNG",
+    "categories": [
+      {
+        "name": "Tham khảo các dịch vụ",
+        "items": [
+          {
+            "id": 9,
+            "label": "Tham khảo các đơn vị thi công decor gia tiên, sự kiện\n- Moodboard concept của mỗi sự kiện \n- Chi tiết các hạng mục, số lượng của các hạng mục trong sự kiện\n- So sánh chi phí, chất lượng của các bên thi công ",
+            "status": false
+          },
+          {
+            "id": 10,
+            "label": "Tham khảo các đơn vị quay chụp ảnh cưới: \n- Mood chụp của các bên \n- Nước màu ảnh mong muốn \n- Số lượng máy chụp, máy quay cho 2 nhà \n- Trao đổi lịch trình, giờ giấc cụ thể ",
+            "status": false
+          },
+          {
+            "id": 11,
+            "label": "Tham khảo các đơn vị làm tráp dạm ngõ, ăn hỏi, tráp xin dâu, tráp lại quả \n- Tìm hiểu về ý nghĩa của từng loại tráp và thời gian sử dụng phù hợp\n- Màu sắc tráp phù hợp với màu sắc không gian sự kiện \n- Thống nhất số lượng tráp và chi tiết tráp với 2 bên gia đình\n- Thời gian bàn giao tráp ",
+            "status": false
+          },
+          {
+            "id": 12,
+            "label": "Tham khảo các bên váy cưới cô dâu",
+            "status": false
+          }
+        ]
+      },
+      {
+        "name": "Chụp ảnh pre-wedding",
+        "items": [
+          {
+            "id": 13,
+            "label": "Chụp ảnh pre-wedding: \n- Lên mood-board chụp ảnh \n- Thử váy cưới và suit \n- Mua giày cưới cho cô dâu và chú rể \n- Lựa chọn makeup và kiểu tóc phù hợp với gương mặt, trang phục",
+            "status": false
+          },
+          {
+            "id": 14,
+            "label": "Sắp xếp người thân hỗ trợ trong buổi chụp",
+            "status": false
+          },
+          {
+            "id": 15,
+            "label": "Chuẩn bị các phụ kiện cho buổi chụp: \n- Miếng đệm gót chân và bảo vệ ngón chân \n- Đồ lót phù hợp với trang phục cho cô dâu \n- Quạt cầm tay mini \n- Nước lọc và đồ ăn nhẹ \n- Check lại với bên studio về các phụ kiện theo mood-board chụp",
+            "status": false
+          }
+        ]
+      },
+      {
+        "name": "Phụ kiện",
+        "items": [
+          {
+            "id": 16,
+            "label": "Trang sức chụp pre-wedding",
+            "status": false
+          },
+          {
+            "id": 17,
+            "label": "Trang sức mặc cùng áo dài ăn hỏi",
+            "status": false
+          },
+          {
+            "id": 18,
+            "label": "Trang sức mặc cùng váy cưới",
+            "status": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "TRƯỚC ĐÁM CƯỚI 2 THÁNG",
+    "categories": [
+      {
+        "name": "Thiệp cưới và khách mời",
+        "items": [
+          {
+            "id": 19,
+            "label": "Lên danh sách khách mời của 2 gia đình",
+            "status": false
+          },
+          {
+            "id": 20,
+            "label": "Mời khách mời ở xa",
+            "status": false
+          },
+          {
+            "id": 21,
+            "label": "Tham khảo thiệp cưới giấy \nLưu ý: Bạn nên chọn mẫu thiệp phù hợp với sở thích cá nhân, cân bằng với nhu cầu của bố mẹ 2 bên",
+            "status": false
+          },
+          {
+            "id": 22,
+            "label": "Đặt thiệp cưới \nLưu ý: Đến xưởng để lựa chọn chất liệu giấy và kiểm tra chất lượng in ấn trực tiếp",
+            "status": false
+          }
+        ]
+      },
+      {
+        "name": "Sửa chữa nhà cửa",
+        "items": [
+          {
+            "id": 23,
+            "label": "Sơn sửa, dọn dẹp xung quanh nhà",
+            "status": false
+          },
+          {
+            "id": 24,
+            "label": "Sắm nội thất cho phòng cưới",
+            "status": false
+          },
+          {
+            "id": 25,
+            "label": "Mua chăn ga gối đệm cho phòng cưới",
+            "status": false
+          }
+        ]
+      },
+      {
+        "name": "Trang phục",
+        "items": [
+          {
+            "id": 26,
+            "label": "Tham khảo và chốt makeup cho cô dâu và mẹ 2 bên",
+            "status": false
+          },
+          {
+            "id": 27,
+            "label": "Mua/thuê váy đi bàn cho cô dâu",
+            "status": false
+          },
+          {
+            "id": 28,
+            "label": "Mua giày cao gót và giày đế xuồng cho cô dâu",
+            "status": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "TRƯỚC ĐÁM CƯỚI 1 THÁNG",
+    "categories": [
+      {
+        "name": "Làm đẹp + Trang phục",
+        "items": [
+          {
+            "id": 29,
+            "label": "Makeup và làm tóc thử cho ngày ăn hỏi và cưới",
+            "status": false
+          },
+          {
+            "id": 30,
+            "label": "Nhuộm tóc đều màu cho cô dâu",
+            "status": false
+          },
+          {
+            "id": 31,
+            "label": "Thử lại trang phục của cô dâu, chú rể \nChỉnh sửa theo size nếu cần",
+            "status": false
+          }
+        ]
+      },
+      {
+        "name": "Nhân sự và khách mời",
+        "items": [
+          {
+            "id": 32,
+            "label": "Mời khách",
+            "status": false
+          },
+          {
+            "id": 33,
+            "label": "Phân chia công việc trong các ngày sự kiện cho mỗi thành viên trong gia đình",
+            "status": false
+          },
+          {
+            "id": 34,
+            "label": "Sắp xếp nhân sự bê tráp, phù dâu, phù rể, người xách vali cho cô dâu",
+            "status": false
+          },
+          {
+            "id": 35,
+            "label": "Thuê xe đưa đón khách",
+            "status": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "TRƯỚC ĐÁM CƯỚI 1 TUẦN",
+    "categories": [
+      {
+        "name": "Công việc chung",
+        "items": [
+          {
+            "id": 36,
+            "label": "Kiểm tra lại lần cuối các hạng mục, dịch vụ",
+            "status": false
+          },
+          {
+            "id": 37,
+            "label": "Kiểm tra lại phân chia công việc của mỗi người trong gia đình, bạn bè",
+            "status": false
+          },
+          {
+            "id": 38,
+            "label": "Nhắc lại lịch cưới cho người thân, bạn bè",
+            "status": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "TRƯỚC ĐÁM CƯỚI 1 NGÀY",
+    "categories": [
+      {
+        "name": "Công việc chung",
+        "items": [
+          {
+            "id": 39,
+            "label": "Sắp xếp vali và dặn người xách vali tuỳ vào phong tục từng nơi: \n- 2-3 bộ quần áo \n- 1 bộ đồ tiếp khách tại nhà trai \n- Đồ skincare và makeup đơn giản",
+            "status": false
+          },
+          {
+            "id": 40,
+            "label": "Chuẩn bị đầy đủ trang phục, giày",
+            "status": false
+          },
+          {
+            "id": 41,
+            "label": "Sắp xếp, dọn dẹp lại phòng cưới, phòng cô dâu",
+            "status": false
+          }
+        ]
+      }
+    ]
+  }
+]

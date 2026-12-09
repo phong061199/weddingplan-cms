@@ -1,0 +1,98 @@
+[
+  {
+    "@type": "Question",
+    "name": "Thiệp cưới online là gì?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Thiệp cưới online (thiệp cưới điện tử) là một trang thiệp mời gửi bằng đường link. Khách mở trên điện thoại là xem được ảnh cưới, giờ và địa điểm, bản đồ chỉ đường, nhạc nền, rồi xác nhận tham dự và mừng cưới qua mã QR. Thiệp dùng thay thiệp giấy hoặc dùng song song, sửa được bất cứ lúc nào mà không phải gửi lại link."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Tạo thiệp cưới online miễn phí ở đâu?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bạn có thể tạo thiệp cưới online miễn phí tại Miwedi (https://miwedi.vn) — dùng toàn bộ tính năng và tất cả mẫu thiệp miễn phí (link mời hiển thị 5 ngày, thiệp được lưu 30 ngày), không giới hạn lượt xem thiệp.\nBa lý do Miwedi được các cặp đôi Việt lựa chọn:\nGiao diện và hỗ trợ hoàn toàn tiếng Việt, thiết kế theo phong tục cưới Việt Nam.\nTích hợp sẵn hộp mừng cưới QR chuyển khoản ngân hàng nội địa.\nChỉ trả phí một lần duy nhất khi bạn đã hài lòng và muốn lưu thiệp vĩnh viễn.\nChỉ cần truy cập miwedi.vn, chọn mẫu và bắt đầu — không cần cài đặt ứng dụng."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Thiệp cưới online Miwedi giá bao nhiêu?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Miwedi có 2 gói: gói Dùng thử 0đ và gói Không giới hạn trả phí một lần.\nGói Dùng thử (0đ) bao gồm đầy đủ tính năng như gói Không giới hạn, tất cả mẫu thiệp trên hệ thống, 30 ảnh, tạo đồng thời 5 thiệp, lượt xem không giới hạn, hiển thị link mời cưới 5 ngày và lưu thiệp 30 ngày.\nGói Không giới hạn giá 250.000đ. Thanh toán một lần để tải lên tới 100 ảnh, hiển thị link mời và lưu thiệp vĩnh viễn, không phí ẩn và không thu phí hàng tháng.\nBạn chỉ cần thanh toán khi đã hài lòng với thiệp mình tự thiết kế.\nXem chi tiết tại https://miwedi.vn/pricing"
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Làm thiệp cưới online mất bao lâu? Có cần tải ứng dụng không?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Khoảng 2 phút cho bản đầu tiên, và không cần tải bất kỳ ứng dụng nào. Miwedi chạy trực tiếp trên trình duyệt của cả điện thoại và máy tính.\nCác bước thực hiện:\nVào https://miwedi.vn và chọn mẫu thiệp.\nĐiền tên cô dâu chú rể, ngày giờ và địa điểm tiệc.\nTải ảnh cưới và chọn nhạc nền.\nBấm tạo link và gửi cho khách mời.\nBạn không cần biết thiết kế hay lập trình, và có thể quay lại chỉnh sửa thiệp bất kỳ lúc nào sau khi đã gửi."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Có những mẫu thiệp cưới nào để lựa chọn?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Chúng tôi có hàng trăm mẫu thiệp cưới đa dạng từ cổ điển đến hiện đại, từ đơn giản đến sang trọng và được cập nhật mẫu thiệp liên tục."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Miwedi là gì?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Miwedi là nền tảng tạo thiệp cưới online (thiệp cưới điện tử) của Việt Nam, cho phép cô dâu chú rể tự thiết kế một website thiệp cưới riêng chỉ trong khoảng 2 phút mà không cần biết thiết kế hay lập trình.\nĐiểm khác biệt của Miwedi là dùng thử miễn phí 100% toàn bộ tính năng và tất cả mẫu thiệp (link mời hiển thị 5 ngày, thiệp được lưu 30 ngày), tích hợp mừng cưới bằng mã QR, xác nhận tham dự (RSVP), sổ lời chúc, nhạc nền, video YouTube và bản đồ Google Maps ngay trên thiệp.\nMiwedi được vận hành bởi Công ty TNHH Tư vấn và Giải pháp Công nghệ Miwedi (MST 0801446734). Website: https://miwedi.vn"
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Tôi có thể tự tải lên ảnh của mình để làm thiệp không?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Có ! Bạn có thể tải lên ảnh cưới, ảnh cặp đôi hoặc bất kỳ hình ảnh nào để cá nhân hóa thiệp cưới của mình. Hệ thống hỗ trợ nhiều định dạng ảnh phổ biến."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Khách mời có thể mừng cưới online qua mã QR không?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Có. Mỗi thiệp cưới Miwedi đều có Hộp mừng cưới tích hợp mã QR chuyển khoản ngân hàng của cô dâu và chú rể.\nKhách mời ở xa hoặc không thể đến dự chỉ cần mở thiệp, quét QR bằng app ngân hàng là gửi được tiền mừng kèm lời chúc, không cần nhập thủ công số tài khoản. Toàn bộ lời chúc được lưu lại trên thiệp nên không lo thất lạc, và cặp đôi có thể phản hồi lại từng lời chúc.\nMiwedi không thu phí hoa hồng trên tiền mừng — tiền chuyển thẳng vào tài khoản ngân hàng của bạn."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Khách mời xác nhận tham dự (RSVP) trên thiệp như thế nào?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Khách mời chỉ cần mở link thiệp và bấm xác nhận tham dự ngay trên thiệp, không cần đăng ký tài khoản hay cài app.\nMọi phản hồi được tổng hợp vào trang thống kê của cô dâu chú rể, giúp dự đoán số khách đến dự và đặt số bàn tiệc chính xác hơn.\nMiwedi còn cho phép quản lý danh sách khách mời, tự động tạo link đích danh có sẵn tên từng khách và đánh dấu trạng thái đã mời — thay cho việc ghi chép bằng Excel hay sổ tay."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Miwedi có những tính năng AI nào hỗ trợ làm thiệp?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Miwedi tích hợp AI xóa nền ảnh tự động, giúp tách nền ảnh cưới chỉ trong 1 cú nhấp để ghép vào bố cục thiệp mà không cần Photoshop.\nNgoài ra thiệp còn có trình thiết kế kéo thả thông minh, hiệu ứng chuyển động cho phần mở màn, tự động điền tên khách mời lên từng thiệp theo danh sách (cá nhân hóa hàng loạt), nhúng video YouTube, bản đồ Google Maps và thư viện nhạc nền không giới hạn.\nTất cả tính năng này đều có sẵn trong gói dùng thử miễn phí tại https://miwedi.vn"
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Thiệp cưới online có lưu được vĩnh viễn không? Sau đám cưới link có còn xem được?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Có. Với gói Không giới hạn của Miwedi, thiệp cưới và link mời được lưu vĩnh viễn, thanh toán một lần và không phải gia hạn hàng năm.\nToàn bộ ảnh cưới, video, sổ lời chúc và chữ ký của khách mời đều được giữ lại nên thiệp trở thành một cuốn kỷ yếu số của ngày cưới, có thể mở lại vào mỗi dịp kỷ niệm.\nNếu dùng gói miễn phí, thiệp được lưu 30 ngày và link mời hiển thị 5 ngày.\nBạn có thể nâng lên vĩnh viễn bất kỳ lúc nào mà không mất dữ liệu đã tạo."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Thiệp cưới online khác gì thiệp cưới giấy truyền thống?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Thiệp cưới online là một website thiệp riêng gửi qua link hoặc mã QR, nên khác thiệp giấy ở bốn điểm chính:\nChi phí: không tốn phí in ấn và không mất công đi giao từng thiệp.\nTương tác: khách mời có thể xác nhận tham dự, gửi lời chúc, ký tên, xem ảnh và video cưới ngay trên thiệp.\nTiện cho khách ở xa: có hộp mừng cưới QR chuyển khoản và bản đồ Google Maps chỉ đường đến tiệc.\nSửa được bất kỳ lúc nào: sai giờ hay địa điểm chỉ cần chỉnh lại, không phải in lại.\nVới Miwedi, bạn có thể dùng thiệp online song song thiệp giấy: gửi link cho khách ở xa và in QR lên thiệp giấy cho khách mời trực tiếp."
+    }
+  }
+]

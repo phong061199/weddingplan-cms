@@ -1,0 +1,88 @@
+{
+  "orientations": [
+    {
+      "value": "doc",
+      "label": "Cuộn dọc",
+      "count": 74
+    },
+    {
+      "value": "ngang",
+      "label": "Lật trang",
+      "count": 13
+    }
+  ],
+  "colors": [
+    {
+      "value": "trang",
+      "label": "Trắng",
+      "count": 61
+    },
+    {
+      "value": "do",
+      "label": "Đỏ",
+      "count": 45
+    },
+    {
+      "value": "den",
+      "label": "Đen",
+      "count": 34
+    },
+    {
+      "value": "xam",
+      "label": "Xám",
+      "count": 24
+    },
+    {
+      "value": "kem",
+      "label": "Kem",
+      "count": 21
+    },
+    {
+      "value": "den-xam",
+      "label": "Đen xám",
+      "count": 10
+    },
+    {
+      "value": "vang",
+      "label": "Vàng",
+      "count": 10
+    },
+    {
+      "value": "trang-xam",
+      "label": "Trắng xám",
+      "count": 8
+    },
+    {
+      "value": "cam",
+      "label": "Cam",
+      "count": 7
+    },
+    {
+      "value": "xanh-duong",
+      "label": "Xanh dương",
+      "count": 4
+    },
+    {
+      "value": "xanh-la",
+      "label": "Xanh lá",
+      "count": 4
+    },
+    {
+      "value": "tim",
+      "label": "Tím",
+      "count": 3
+    },
+    {
+      "value": "nau-ca-phe",
+      "label": "Nâu cà phê",
+      "count": 2
+    },
+    {
+      "value": "hong",
+      "label": "Hồng",
+      "count": 2
+    }
+  ],
+  "categories": [],
+  "kinds": []
+}

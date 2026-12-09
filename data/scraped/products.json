@@ -1,0 +1,43 @@
+{
+  "products": [
+    {
+      "code": "thiep",
+      "name": "Thiệp cưới online",
+      "enabled": true,
+      "kinds": [
+        "thiep-doc",
+        "thiep-ngang"
+      ],
+      "unit": "thiệp",
+      "max_projects": 5,
+      "publish_days": 5,
+      "storage_days": 30,
+      "paid_max_images": 100
+    },
+    {
+      "code": "slide",
+      "name": "Slide trình chiếu",
+      "enabled": true,
+      "kinds": [
+        "slide-cuoi",
+        "slide-dam-ngo"
+      ],
+      "unit": "slide",
+      "max_projects": 5,
+      "publish_days": 5,
+      "storage_days": 30
+    },
+    {
+      "code": "led",
+      "name": "Màn LED Sao Rơi",
+      "enabled": true,
+      "kinds": [
+        "slide-led"
+      ],
+      "unit": "màn LED",
+      "max_projects": 5,
+      "publish_days": 5,
+      "storage_days": 30
+    }
+  ]
+}

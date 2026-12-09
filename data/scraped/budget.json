@@ -1,0 +1,397 @@
+[
+  {
+    "time": "Thống nhất giữa hai gia đình",
+    "items": [
+      {
+        "id": 1,
+        "label": "Thưa chuyện bố mẹ",
+        "status": false
+      },
+      {
+        "id": 2,
+        "label": "Sắp xếp 2 bên gia đình gặp mặt",
+        "status": false
+      },
+      {
+        "id": 3,
+        "label": "Chọn ngày dạm ngõ, ăn hỏi, cưới",
+        "status": false
+      }
+    ]
+  },
+  {
+    "time": "Sửa chữa nhà cửa",
+    "items": [
+      {
+        "id": 4,
+        "label": "Sửa chữa nhà CD",
+        "status": false
+      },
+      {
+        "id": 5,
+        "label": "Sửa chữa nhà CR",
+        "status": false
+      },
+      {
+        "id": 6,
+        "label": "Mua nội thất phòng cưới",
+        "status": false
+      }
+    ]
+  },
+  {
+    "time": "Chụp ảnh cưới",
+    "items": [
+      {
+        "id": 7,
+        "label": "Ý tưởng ảnh cưới",
+        "status": false
+      },
+      {
+        "id": 8,
+        "label": "Tìm và chốt đơn vị chụp ảnh cưới",
+        "status": false
+      },
+      {
+        "id": 9,
+        "label": "Trang phục chụp ảnh cưới cho CD",
+        "status": false
+      },
+      {
+        "id": 10,
+        "label": "Trang phục chụp ảnh cưới cho  CR",
+        "status": false
+      },
+      {
+        "id": 11,
+        "label": "Giày cao gót cho CD",
+        "status": false
+      },
+      {
+        "id": 12,
+        "label": "Giày tây cho CR",
+        "status": false
+      },
+      {
+        "id": 13,
+        "label": "Phụ kiện bổ sung chụp ảnh theo concept: hoa cầm tay, pháo giấy,...",
+        "status": false
+      },
+      {
+        "id": 14,
+        "label": "Đi làm nail",
+        "status": false
+      },
+      {
+        "id": 15,
+        "label": "Chuẩn bị danh sách dáng chụp ảnh",
+        "status": false
+      },
+      {
+        "id": 16,
+        "label": "Chọn layout makeup và tóc cho mỗi concept chụp",
+        "status": false
+      },
+      {
+        "id": 17,
+        "label": "Đi chụp ảnh cưới",
+        "status": false
+      },
+      {
+        "id": 18,
+        "label": "Chọn ảnh + hoàn thiện album với studio",
+        "status": false
+      },
+      {
+        "id": 19,
+        "label": "Nghiệm thu file mềm, slide & ảnh cứng",
+        "status": false
+      }
+    ]
+  },
+  {
+    "time": "Lễ dạm ngõ",
+    "items": [
+      {
+        "id": 20,
+        "label": "Chốt ý tưởng decor lễ dạm ngõ",
+        "status": false
+      },
+      {
+        "id": 21,
+        "label": "Nhà cung cấp decor",
+        "status": false
+      },
+      {
+        "id": 22,
+        "label": "Tráp dạm ngõ",
+        "status": false
+      },
+      {
+        "id": 23,
+        "label": "Danh sách người thân tham dự",
+        "status": false
+      },
+      {
+        "id": 24,
+        "label": "Sắp xếp xe sang nhà gái",
+        "status": false
+      },
+      {
+        "id": 25,
+        "label": "Trang phục cho CD",
+        "status": false
+      },
+      {
+        "id": 26,
+        "label": "Trang phục cho CR",
+        "status": false
+      },
+      {
+        "id": 27,
+        "label": "Trang phục cho bố mẹ CD",
+        "status": false
+      },
+      {
+        "id": 28,
+        "label": "Trang phục cho bố mẹ CR",
+        "status": false
+      },
+      {
+        "id": 29,
+        "label": "Làm nail",
+        "status": false
+      },
+      {
+        "id": 30,
+        "label": "Bánh trà mời khách",
+        "status": false
+      },
+      {
+        "id": 31,
+        "label": "Đặt tiệc mời nhà trai",
+        "status": false
+      },
+      {
+        "id": 32,
+        "label": "Khảo sát, chốt đơn vị quay chụp",
+        "status": false
+      }
+    ]
+  },
+  {
+    "time": "Lễ ăn hỏi",
+    "items": [
+      {
+        "id": 33,
+        "label": "Chốt ý tưởng decor lễ ăn hỏi",
+        "status": false
+      },
+      {
+        "id": 34,
+        "label": "Chốt số lượng, các lễ tráp ăn hỏi",
+        "status": false
+      },
+      {
+        "id": 35,
+        "label": "Chốt đơn vị cung cấp tráp lễ ăn hỏi",
+        "status": false
+      },
+      {
+        "id": 36,
+        "label": "Nhân sự, trang phục bê tráp, lì xì",
+        "status": false
+      },
+      {
+        "id": 37,
+        "label": "Danh sách người thân tham dự",
+        "status": false
+      },
+      {
+        "id": 38,
+        "label": "Sắp xếp xe sang nhà gái",
+        "status": false
+      },
+      {
+        "id": 39,
+        "label": "Trang phục cho CD",
+        "status": false
+      },
+      {
+        "id": 40,
+        "label": "Trang phục cho CR",
+        "status": false
+      },
+      {
+        "id": 41,
+        "label": "Trang phục cho bố mẹ CD",
+        "status": false
+      },
+      {
+        "id": 42,
+        "label": "Trang phục cho bố mẹ CR",
+        "status": false
+      },
+      {
+        "id": 43,
+        "label": "Phụ kiện khác: \n- Pháo giấy \n- Phụ kiện cài đầu  \n- Phụ kiện cầm tay",
+        "status": false
+      },
+      {
+        "id": 44,
+        "label": "Làm nail",
+        "status": false
+      },
+      {
+        "id": 45,
+        "label": "Bánh trà mời khách",
+        "status": false
+      },
+      {
+        "id": 46,
+        "label": "Chốt đơn vị cung cấp phóng sự",
+        "status": false
+      }
+    ]
+  },
+  {
+    "time": "Lễ thành hôn",
+    "items": [
+      {
+        "id": 47,
+        "label": "Chọn nhà hàng/ sảnh cưới tổ chức",
+        "status": false
+      },
+      {
+        "id": 48,
+        "label": "Chốt ý tưởng decor lễ ăn hỏi",
+        "status": false
+      },
+      {
+        "id": 49,
+        "label": "Chuẩn bị nhạc cưới gửi bên tổ chức sự kiện",
+        "status": false
+      },
+      {
+        "id": 50,
+        "label": "Chuẩn bị slide, video ảnh cưới",
+        "status": false
+      },
+      {
+        "id": 51,
+        "label": "Danh sách phân công công việc tiếp khách",
+        "status": false
+      },
+      {
+        "id": 52,
+        "label": "Chuẩn bị các hoạt động trong lễ cưới: \n- Photobooth chụp ảnh \n- Bảng ghi lời chúc \n- Cắt bánh kem/ Trồng cây hạnh phúc\n- Minigame cho khách mời",
+        "status": false
+      },
+      {
+        "id": 53,
+        "label": "Mua nhẫn cưới",
+        "status": false
+      },
+      {
+        "id": 54,
+        "label": "Chốt danh sách khách mời 2 nhà",
+        "status": false
+      },
+      {
+        "id": 55,
+        "label": "Chốt đơn vị cung cấp thiệp",
+        "status": false
+      },
+      {
+        "id": 56,
+        "label": "Chuẩn bị Miwedi",
+        "status": false
+      },
+      {
+        "id": 57,
+        "label": "Chuẩn bị quà cho khách mời",
+        "status": false
+      },
+      {
+        "id": 58,
+        "label": "Liên hệ và gửi thiệp",
+        "status": false
+      },
+      {
+        "id": 59,
+        "label": "Trao đổi kịch bản với MC sự kiện",
+        "status": false
+      },
+      {
+        "id": 60,
+        "label": "Thuê xe đưa - đón dâu",
+        "status": false
+      },
+      {
+        "id": 61,
+        "label": "Thuê xe cưới",
+        "status": false
+      },
+      {
+        "id": 62,
+        "label": "Trang trí phòng cưới",
+        "status": false
+      },
+      {
+        "id": 63,
+        "label": "Chăn ga gối đệm mới cho phòng cưới",
+        "status": false
+      },
+      {
+        "id": 64,
+        "label": "Hoa cầm tay",
+        "status": false
+      },
+      {
+        "id": 65,
+        "label": "Trang phục cho CD: \n- Váy cưới \n- Váy đi bàn tiếp khách",
+        "status": false
+      },
+      {
+        "id": 66,
+        "label": "Trang phục cho CR",
+        "status": false
+      },
+      {
+        "id": 67,
+        "label": "Trang phục cho bố mẹ CD",
+        "status": false
+      },
+      {
+        "id": 68,
+        "label": "Trang phục cho bố mẹ CR",
+        "status": false
+      },
+      {
+        "id": 69,
+        "label": "Book makeup CD và mẹ  CD",
+        "status": false
+      },
+      {
+        "id": 70,
+        "label": "Book makeup CR và mẹ CR",
+        "status": false
+      },
+      {
+        "id": 71,
+        "label": "Làm nail",
+        "status": false
+      },
+      {
+        "id": 72,
+        "label": "Đặt tiệc mời khách",
+        "status": false
+      },
+      {
+        "id": 73,
+        "label": "Hẹn lịch với đơn vị phóng sự cưới",
+        "status": false
+      }
+    ]
+  }
+]

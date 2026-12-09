@@ -1,0 +1,318 @@
+{
+  "data": [
+    {
+      "features": [],
+      "list_template": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "active": true,
+      "is_default": false,
+      "specs": [
+        {
+          "label": "Mẫu thiệp",
+          "value": "Tất cả mẫu trên hệ thống"
+        },
+        {
+          "label": "Tính năng",
+          "value": "Toàn bộ tính năng"
+        },
+        {
+          "label": "Giới hạn hình ảnh",
+          "value": "100 ảnh",
+          "highlight": true
+        },
+        {
+          "label": "Số thiệp tạo đồng thời",
+          "value": "05 thiệp"
+        },
+        {
+          "label": "Lượt xem thiệp",
+          "value": "Không giới hạn"
+        },
+        {
+          "label": "CTA cuối trang mời cưới",
+          "value": "Không hiển thị",
+          "highlight": true
+        },
+        {
+          "label": "Hiển thị Link mời cưới",
+          "value": "Vĩnh viễn",
+          "highlight": true
+        },
+        {
+          "label": "Thời hạn lưu thiệp",
+          "value": "Vĩnh viễn",
+          "highlight": true
+        }
+      ],
+      "limits": {
+        "storage_days": 0,
+        "publish_days": 0,
+        "max_images": 0,
+        "max_projects": 5
+      },
+      "grants": [
+        "thiep"
+      ],
+      "id": 2,
+      "name": "Gói Thiệp Cưới",
+      "description": "Sử dụng thiệp cưới không giới hạn",
+      "price": 0,
+      "sale_price": 250000,
+      "duration": "Vĩnh viễn",
+      "einvoice_name": "Dịch vụ thiệp cưới điện tử - Gói Không giới hạn tính năng (Sử dụng vĩnh viễn)",
+      "einvoice_unit": "Gói",
+      "kind": "plan",
+      "addon_price": 0
+    },
+    {
+      "features": [],
+      "list_template": [],
+      "active": true,
+      "is_default": true,
+      "specs": [
+        {
+          "label": "Mẫu thiệp",
+          "value": "Tất cả mẫu trên hệ thống"
+        },
+        {
+          "label": "Tính năng",
+          "value": "Toàn bộ tính năng"
+        },
+        {
+          "label": "Giới hạn hình ảnh",
+          "value": "30  ảnh",
+          "highlight": true
+        },
+        {
+          "label": "Số thiệp tạo đồng thời",
+          "value": "05 thiệp"
+        },
+        {
+          "label": "Lượt xem thiệp",
+          "value": "Không giới hạn"
+        },
+        {
+          "label": "CTA cuối trang mời cưới",
+          "value": "Hiển thị với khách mời",
+          "highlight": true
+        },
+        {
+          "label": "Hiển thị Link mời cưới",
+          "value": "5 Ngày",
+          "highlight": true
+        },
+        {
+          "label": "Thời hạn lưu thiệp",
+          "value": "30 Ngày",
+          "highlight": true
+        }
+      ],
+      "limits": {
+        "storage_days": 30,
+        "publish_days": 5,
+        "max_images": 30,
+        "max_projects": 5
+      },
+      "grants": [
+        "thiep"
+      ],
+      "id": 3,
+      "name": "Dùng thử",
+      "description": "Bao gồm tất cả những tính năng như Gói Thiệp cưới",
+      "price": 0,
+      "sale_price": 0,
+      "duration": "05 ngày",
+      "einvoice_name": "Dịch vụ thiệp cưới điện tử - Gói Dùng thử (Thời hạn 05 ngày)",
+      "einvoice_unit": "Gói",
+      "kind": "plan",
+      "addon_price": 0
+    }
+  ],
+  "partner_package": {
+    "features": [
+      "Mọi tính năng của Gói Thiệp cưới",
+      "Link mời cưới mang tên đối tác"
+    ],
+    "list_template": [],
+    "active": true,
+    "is_default": false,
+    "specs": [],
+    "limits": {
+      "storage_days": 0,
+      "publish_days": 0,
+      "max_images": 0,
+      "max_projects": 5
+    },
+    "grants": [
+      "thiep"
+    ],
+    "id": 6,
+    "name": "Gói Đối tác",
+    "description": "Dành cho khách đến từ đối tác của Miwedi.",
+    "price": 0,
+    "sale_price": 250000,
+    "duration": "Vĩnh viễn",
+    "einvoice_name": "Dịch vụ thiệp cưới điện tử - Gói Khách hàng đối tác (Sử dụng vĩnh viễn)",
+    "einvoice_unit": "Gói",
+    "kind": "partner",
+    "addon_price": 0
+  },
+  "product_packages": [
+    {
+      "features": [],
+      "list_template": [],
+      "active": true,
+      "is_default": false,
+      "specs": [
+        {
+          "label": "Mẫu slide",
+          "value": "Tất cả mẫu trên hệ thống",
+          "free_value": "Tất cả mẫu trên hệ thống"
+        },
+        {
+          "label": "Tính năng",
+          "value": "Toàn bộ tính năng",
+          "free_value": "Toàn bộ tính năng"
+        },
+        {
+          "label": "Số slide tạo đồng thời",
+          "value": "05 slide",
+          "free_value": "05 slide"
+        },
+        {
+          "label": "Lượt trình chiếu trên Tivi",
+          "value": "Không giới hạn",
+          "free_value": "Không giới hạn"
+        },
+        {
+          "label": "Hiển thị link trình chiếu",
+          "value": "90 Ngày",
+          "highlight": true,
+          "free_value": "5 Ngày",
+          "free_highlight": true
+        },
+        {
+          "label": "Thời hạn lưu slide",
+          "value": "90 Ngày",
+          "highlight": true,
+          "free_value": "30 Ngày",
+          "free_highlight": true
+        },
+        {
+          "label": "Tải xuống MP4 2K",
+          "value": "Có",
+          "highlight": true,
+          "free_value": "Không",
+          "free_highlight": true
+        },
+        {
+          "label": "Giảm còn 30K khi mua cùng thiệp cưới",
+          "value": "Có",
+          "highlight": true,
+          "free_value": "Không",
+          "free_highlight": true
+        }
+      ],
+      "limits": {
+        "paid_storage_days": 90,
+        "addon_prices": {
+          "2": 30000
+        }
+      },
+      "grants": [
+        "slide"
+      ],
+      "id": 8,
+      "name": "Gói Slide Dạm Ngõ",
+      "description": "Trình chiếu Slide trên Website + Tải xuống MP4",
+      "price": 50000,
+      "sale_price": 0,
+      "duration": "90 Ngày",
+      "einvoice_name": "Dịch vụ trình chiếu lễ cưới, lễ dạm ngõ điện tử - Gói Không giới hạn tính năng (Thời hạn 3 tháng)",
+      "einvoice_unit": "Gói",
+      "kind": "product",
+      "addon_price": 0
+    },
+    {
+      "features": [],
+      "list_template": [],
+      "active": true,
+      "is_default": false,
+      "specs": [
+        {
+          "label": "Mẫu màn LED",
+          "value": "Tất cả mẫu trên hệ thống",
+          "free_value": "Tất cả mẫu trên hệ thống"
+        },
+        {
+          "label": "Tính năng",
+          "value": "Toàn bộ tính năng",
+          "free_value": "Toàn bộ tính năng"
+        },
+        {
+          "label": "Số bản tạo đồng thời",
+          "value": "05 màn LED",
+          "free_value": "05 màn LED"
+        },
+        {
+          "label": "Lượt trình chiếu trên màn LED",
+          "value": "Không giới hạn",
+          "free_value": "Không giới hạn"
+        },
+        {
+          "label": "Hiển thị link trình chiếu",
+          "value": "90 Ngày",
+          "highlight": true,
+          "free_value": "5 Ngày",
+          "free_highlight": true
+        },
+        {
+          "label": "Thời hạn lưu màn LED",
+          "value": "90 Ngày",
+          "highlight": true,
+          "free_value": "30 Ngày",
+          "free_highlight": true
+        },
+        {
+          "label": "Tải xuống MP4 2K",
+          "value": "Có",
+          "highlight": true,
+          "free_value": "Không",
+          "free_highlight": true
+        },
+        {
+          "label": "Giảm còn 30K khi mua cùng thiệp cưới",
+          "value": "Có",
+          "highlight": true,
+          "free_value": "Không",
+          "free_highlight": true
+        }
+      ],
+      "limits": {
+        "paid_storage_days": 90,
+        "addon_prices": {
+          "2": 30000
+        }
+      },
+      "grants": [
+        "led"
+      ],
+      "id": 9,
+      "name": "Gói Màn LED Sao Rơi",
+      "description": "Trình chiếu trên màn LED qua Website + Tải xuống MP4",
+      "price": 50000,
+      "sale_price": 0,
+      "duration": "90 Ngày",
+      "einvoice_name": "Dịch vụ trình chiếu màn LED lễ cưới điện tử - Gói Không giới hạn tính năng (Thời hạn 3 tháng)",
+      "einvoice_unit": "Gói",
+      "kind": "product",
+      "addon_price": 0
+    }
+  ]
+}

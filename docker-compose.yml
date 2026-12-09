@@ -1,0 +1,41 @@
+services:
+  web:
+    build: .
+    container_name: miwedi-web
+    restart: unless-stopped
+    mem_limit: 896m
+    mem_reservation: 256m
+    ports:
+      - "1422:1422"
+    environment:
+      - NODE_ENV=production
+      - PORT=1422
+      - HOSTNAME=0.0.0.0
+      - NODE_OPTIONS=--max-old-space-size=512
+      - GOOGLE_CLIENT_ID=${GOOGLE_CLIENT_ID:-}
+      - GOOGLE_CLIENT_SECRET=${GOOGLE_CLIENT_SECRET:-}
+      - FACEBOOK_CLIENT_ID=${FACEBOOK_CLIENT_ID:-}
+      - FACEBOOK_CLIENT_SECRET=${FACEBOOK_CLIENT_SECRET:-}
+      - ZALO_APP_ID=${ZALO_APP_ID:-}
+      - ZALO_APP_SECRET=${ZALO_APP_SECRET:-}
+      - ADMIN_EMAILS=${ADMIN_EMAILS:-admin@weddingplan.dpdns.org}
+      - ADMIN_ZALO_IDS=${ADMIN_ZALO_IDS:-}
+      - AUTH_SECRET=${AUTH_SECRET:-}
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD:-wedding123456}
+    volumes:
+      - miwedi_data:/app/data
+      - ./public/audio-cache:/app/public/audio-cache
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: miwedi-cloudflared
+    restart: unless-stopped
+    mem_limit: 128m
+    mem_reservation: 48m
+    depends_on:
+      - web
+    network_mode: "service:web"
+    command: tunnel --no-autoupdate run --token eyJhIjoiNTk1YzJhNWMyMjUwYTU1MDJiMzgxNTA2MjY4NjdlZjQiLCJ0IjoiYjA3ODcwZGQtM2I0Ny00ZjI3LTk0NmItMzFjYjAyMWFkYzhlIiwicyI6Ill6YzBZelF4TnpndFlUaG1aUzAwTlRkakxXSXlNbUl0TlRjM09UTTVORE0zTkdFMyJ9
+
+volumes:
+  miwedi_data:

@@ -1,0 +1,219 @@
+@import "tailwindcss";
+@import "./miwedi-canvas.css";
+
+:root {
+  --bg-page: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F6F6F6;
+  --border-subtle: #E5E7EB;
+  --brand-primary: #5C1429;
+  --brand-primary-hover: #7A1C34;
+  --text-heading: #1F1A1C;
+  --text-body: #4B5563;
+  --text-muted: #6B7280;
+
+  --pastel-pink: #E5E7EB;
+  --pastel-pink-soft: #F6F6F6;
+  --pastel-pink-deep: #5C1429;
+  --pastel-pink-hover: #7A1C34;
+
+  --pastel-mint: #E5E7EB;
+  --pastel-mint-soft: #F6F6F6;
+  --pastel-mint-deep: #5C1429;
+  --pastel-mint-hover: #7A1C34;
+
+  --pastel-ink: #1F1A1C;
+  --pastel-muted: #4B5563;
+  --pastel-accent: #5C1429;
+  --pastel-pearl: #FFFFFF;
+  --pastel-border: #E5E7EB;
+  --pastel-border-pink: #E5E7EB;
+
+  --color-primary: var(--brand-primary);
+  --color-secondary: var(--brand-primary);
+  --font-main: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-body: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-display: "Playfair Display", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-body);
+  background-color: var(--bg-page);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-main {
+  font-family: var(--font-body);
+}
+
+.font-heading,
+.template-card-title {
+  font-family: var(--font-heading);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  color: var(--text-heading);
+}
+
+/* Modern Classic Neutral & Burgundy Utilities */
+.bg-pastel-duo {
+  background-color: #F6F6F6;
+}
+
+.bg-pastel-duo-strong {
+  background-color: #5C1429;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.bg-pastel-duo-strong:hover {
+  background-color: #7A1C34;
+}
+
+.text-pastel-gradient {
+  color: #5C1429;
+}
+
+/* Keyframes matching Wedding template reveal & interactive card animations */
+@keyframes fade-in {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes slide-up {
+  0% { opacity: 0; transform: translateY(32px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes slide-down {
+  0% { opacity: 0; transform: translateY(-32px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes slide-left {
+  0% { opacity: 0; transform: translateX(32px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+@keyframes slide-right {
+  0% { opacity: 0; transform: translateX(-32px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+@keyframes zoom-in {
+  0% { opacity: 0; transform: scale(0.6); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes thumb-pan {
+  0% { object-position: 50% 0%; }
+  100% { object-position: 50% 100%; }
+}
+@keyframes float-confetti {
+  0% { transform: translateY(-10vh) rotate(0deg); opacity: 0; }
+  15% { opacity: 0.9; }
+  85% { opacity: 0.9; }
+  100% { transform: translateY(95vh) rotate(360deg); opacity: 0; }
+}
+@keyframes pastel-glow {
+  0%, 100% { box-shadow: 0 0 0 1px rgba(229, 231, 235, 1), 0 4px 16px rgba(31, 26, 28, 0.06); }
+  50% { box-shadow: 0 0 0 1.5px rgba(92, 20, 41, 0.25), 0 8px 24px rgba(31, 26, 28, 0.1); }
+}
+
+.animate-thumb-pan:hover img.pan-preview {
+  animation: thumb-pan 24s linear 0.2s infinite alternate;
+}
+
+.animate-pastel-glow {
+  animation: pastel-glow 3.5s ease-in-out infinite;
+}
+
+/* Blog rich content styling (.ck-content) */
+.ck-content {
+  color: #4B5563;
+  word-break: break-word;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+.ck-content > :first-child { margin-top: 0; }
+.ck-content h1, .ck-content h2, .ck-content h3, .ck-content h4 {
+  color: #1F1A1C;
+  font-family: var(--font-heading);
+  margin: 1.6em 0 0.6em;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.ck-content h1 { font-size: 1.9rem; }
+.ck-content h2 { font-size: 1.45rem; }
+.ck-content h3 { font-size: 1.2rem; }
+.ck-content p { margin: 0 0 1em; }
+.ck-content ul, .ck-content ol { margin: 0 0 1em; padding-left: 1.5rem; }
+.ck-content ul { list-style: disc; }
+.ck-content ol { list-style: decimal; }
+.ck-content li { margin: 0.35em 0; }
+.ck-content a {
+  color: #5C1429;
+  text-underline-offset: 3px;
+  text-decoration: underline;
+}
+.ck-content a:hover { color: #7A1C34; }
+.ck-content blockquote {
+  border-left: 4px solid #5C1429;
+  background: #F6F6F6;
+  border-radius: 0 12px 12px 0;
+  color: #1F1A1C;
+  margin: 1.2em 0;
+  padding: 0.85em 1.2rem;
+  font-style: italic;
+}
+.ck-content img, .ck-content video {
+  border-radius: 12px;
+  max-width: 100%;
+  height: auto;
+  margin: 1.25em auto;
+  box-shadow: 0 8px 24px rgba(31, 26, 28, 0.08);
+}
+.ck-content table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.25em 0;
+  display: block;
+  overflow-x: auto;
+}
+.ck-content th, .ck-content td {
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid var(--pastel-border);
+  min-width: 6rem;
+  padding: 0.65rem 0.85rem;
+}
+.ck-content th {
+  background: var(--pastel-mint-soft);
+  font-weight: 600;
+}
+
+/* Wedding Canvas Container Styles */
+.editor-canvas-root {
+  position: relative;
+  transform-origin: top center;
+}
+.pack-layer {
+  box-sizing: border-box;
+}
+.pack-photo-box__wrapper img,
+.pack-photo-box img {
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
